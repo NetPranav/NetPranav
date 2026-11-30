@@ -1,10 +1,10 @@
 <div align="center">
-<a href="https://github.com/NetPranav/WebGen"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-11-29-aurora-dark.webp"><img alt="Pranav Dubey's profile in the Aurora glass design. Today's UI: LazyLayout. Also today: SkyRiseFPV." src="./generated/daily/2026-11-29-aurora-light.webp" width="100%"></picture></a>
+<a href="https://github.com/NetPranav"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-11-30-material3-dark.webp"><img alt="Pranav Dubey's profile in the Material 3 Expressive design. Today's UI: Smart Cursor. Also today: Mahaurja." src="./generated/daily/2026-11-30-material3-light.webp" width="100%"></picture></a>
 </div>
 
 <div align="center">
 
-**Today** [LazyLayout](https://github.com/NetPranav/WebGen) · **Also today** SkyRiseFPV · **Design** Aurora glass · [All repositories](https://github.com/NetPranav?tab=repositories)
+**Today** Smart Cursor · **Also today** Mahaurja · **Design** Material 3 Expressive · [All repositories](https://github.com/NetPranav?tab=repositories)
 
 </div>
 
