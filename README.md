@@ -1,10 +1,10 @@
 <div align="center">
-<a href="https://github.com/NetPranav"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-01-swiss-dark.webp"><img alt="Pranav Dubey's profile in the Swiss bento design. Today's UI: Mahaurja. Also today: OncoPattern." src="./generated/daily/2026-12-01-swiss-light.webp" width="100%"></picture></a>
+<a href="https://github.com/NetPranav/Cancer-classification-"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-02-nowplaying-dark.webp"><img alt="Pranav Dubey's profile in the Now playing design. Today's UI: OncoPattern. Also today: LazyLayout." src="./generated/daily/2026-12-02-nowplaying-light.webp" width="100%"></picture></a>
 </div>
 
 <div align="center">
 
-**Today** Mahaurja · **Also today** [OncoPattern](https://github.com/NetPranav/Cancer-classification-) · **Design** Swiss bento · [All repositories](https://github.com/NetPranav?tab=repositories)
+**Today** [OncoPattern](https://github.com/NetPranav/Cancer-classification-) · **Also today** [LazyLayout](https://github.com/NetPranav/WebGen) · **Design** Now playing · [All repositories](https://github.com/NetPranav?tab=repositories)
 
 </div>
 
