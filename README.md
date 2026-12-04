@@ -1,10 +1,10 @@
 <div align="center">
-<a href="https://github.com/NetPranav/Cancer-classification-"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-02-nowplaying-dark.webp"><img alt="Pranav Dubey's profile in the Now playing design. Today's UI: OncoPattern. Also today: LazyLayout." src="./generated/daily/2026-12-02-nowplaying-light.webp" width="100%"></picture></a>
+<a href="https://github.com/NetPranav/Humanoid-Face-3D"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-04-minimal-dark.webp"><img alt="Pranav Dubey's profile in the Minimal editorial design. Today's UI: Humanoid-Face-3D. Also today: SkyRiseFPV." src="./generated/daily/2026-12-04-minimal-light.webp" width="100%"></picture></a>
 </div>
 
 <div align="center">
 
-**Today** [OncoPattern](https://github.com/NetPranav/Cancer-classification-) · **Also today** [LazyLayout](https://github.com/NetPranav/WebGen) · **Design** Now playing · [All repositories](https://github.com/NetPranav?tab=repositories)
+**Today** [Humanoid-Face-3D](https://github.com/NetPranav/Humanoid-Face-3D) · **Also today** SkyRiseFPV · **Design** Minimal editorial · [All repositories](https://github.com/NetPranav?tab=repositories)
 
 </div>
 
