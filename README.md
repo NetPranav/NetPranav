@@ -1,10 +1,10 @@
 <div align="center">
-<a href="https://github.com/NetPranav"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-08-aurora-dark.webp"><img alt="Pranav Dubey's profile in the Aurora glass design. Today's UI: SkyRiseFPV. Also today: Cero Terminal." src="./generated/daily/2026-12-08-aurora-light.webp" width="100%"></picture></a>
+<a href="https://github.com/NetPranav/Cero-Terminal"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-09-nowplaying-dark.webp"><img alt="Pranav Dubey's profile in the Now playing design. Today's UI: Cero Terminal. Also today: OncoPattern." src="./generated/daily/2026-12-09-nowplaying-light.webp" width="100%"></picture></a>
 </div>
 
 <div align="center">
 
-**Today** SkyRiseFPV · **Also today** [Cero Terminal](https://github.com/NetPranav/Cero-Terminal) · **Design** Aurora glass · [All repositories](https://github.com/NetPranav?tab=repositories)
+**Today** [Cero Terminal](https://github.com/NetPranav/Cero-Terminal) · **Also today** [OncoPattern](https://github.com/NetPranav/Cancer-classification-) · **Design** Now playing · [All repositories](https://github.com/NetPranav?tab=repositories)
 
 </div>
 
