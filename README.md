@@ -1,10 +1,10 @@
 <div align="center">
-<a href="https://github.com/NetPranav/Cero-Terminal"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-09-nowplaying-dark.webp"><img alt="Pranav Dubey's profile in the Now playing design. Today's UI: Cero Terminal. Also today: OncoPattern." src="./generated/daily/2026-12-09-nowplaying-light.webp" width="100%"></picture></a>
+<a href="https://github.com/NetPranav/Cancer-classification-"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-10-neobrutal-dark.webp"><img alt="Pranav Dubey's profile in the Neo-brutalist design. Today's UI: OncoPattern. Also today: Magnm Build Planner." src="./generated/daily/2026-12-10-neobrutal-light.webp" width="100%"></picture></a>
 </div>
 
 <div align="center">
 
-**Today** [Cero Terminal](https://github.com/NetPranav/Cero-Terminal) · **Also today** [OncoPattern](https://github.com/NetPranav/Cancer-classification-) · **Design** Now playing · [All repositories](https://github.com/NetPranav?tab=repositories)
+**Today** [OncoPattern](https://github.com/NetPranav/Cancer-classification-) · **Also today** [Magnm Build Planner](https://github.com/NetPranav/Magnm-Pitch) · **Design** Neo-brutalist · [All repositories](https://github.com/NetPranav?tab=repositories)
 
 </div>
 
