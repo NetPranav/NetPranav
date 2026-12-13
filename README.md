@@ -1,10 +1,10 @@
 <div align="center">
-<a href="https://github.com/NetPranav"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-12-material3-dark.webp"><img alt="Pranav Dubey's profile in the Material 3 Expressive design. Today's UI: Mahaurja. Also today: Smart Cursor." src="./generated/daily/2026-12-12-material3-light.webp" width="100%"></picture></a>
+<a href="https://github.com/NetPranav"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-13-swiss-dark.webp"><img alt="Pranav Dubey's profile in the Swiss bento design. Today's UI: Smart Cursor. Also today: Humanoid-Face-3D." src="./generated/daily/2026-12-13-swiss-light.webp" width="100%"></picture></a>
 </div>
 
 <div align="center">
 
-**Today** Mahaurja · **Also today** Smart Cursor · **Design** Material 3 Expressive · [All repositories](https://github.com/NetPranav?tab=repositories)
+**Today** Smart Cursor · **Also today** [Humanoid-Face-3D](https://github.com/NetPranav/Humanoid-Face-3D) · **Design** Swiss bento · [All repositories](https://github.com/NetPranav?tab=repositories)
 
 </div>
 
