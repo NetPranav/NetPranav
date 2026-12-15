@@ -1,10 +1,10 @@
 <div align="center">
-<a href="https://github.com/NetPranav"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-14-minimal-dark.webp"><img alt="Pranav Dubey's profile in the Minimal editorial design. Today's UI: SkyRiseFPV. Also today: Humanoid-Face-3D." src="./generated/daily/2026-12-14-minimal-light.webp" width="100%"></picture></a>
+<a href="https://github.com/NetPranav/Humanoid-Face-3D"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-15-swiss-dark.webp"><img alt="Pranav Dubey's profile in the Swiss bento design. Today's UI: Humanoid-Face-3D. Also today: Smart Cursor." src="./generated/daily/2026-12-15-swiss-light.webp" width="100%"></picture></a>
 </div>
 
 <div align="center">
 
-**Today** SkyRiseFPV · **Also today** [Humanoid-Face-3D](https://github.com/NetPranav/Humanoid-Face-3D) · **Design** Minimal editorial · [All repositories](https://github.com/NetPranav?tab=repositories)
+**Today** [Humanoid-Face-3D](https://github.com/NetPranav/Humanoid-Face-3D) · **Also today** Smart Cursor · **Design** Swiss bento · [All repositories](https://github.com/NetPranav?tab=repositories)
 
 </div>
 
