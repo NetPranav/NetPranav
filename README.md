@@ -1,10 +1,10 @@
 <div align="center">
-<a href="https://github.com/NetPranav/Cancer-classification-"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-18-aurora-dark.webp"><img alt="Pranav Dubey's profile in the Aurora glass design. Today's UI: OncoPattern. Also today: Magnm Build Planner." src="./generated/daily/2026-12-18-aurora-light.webp" width="100%"></picture></a>
+<a href="https://github.com/NetPranav/Magnm-Pitch"><picture><source media="(prefers-color-scheme: dark)" srcset="./generated/daily/2026-12-19-nowplaying-dark.webp"><img alt="Pranav Dubey's profile in the Now playing design. Today's UI: Magnm Build Planner. Also today: LazyLayout." src="./generated/daily/2026-12-19-nowplaying-light.webp" width="100%"></picture></a>
 </div>
 
 <div align="center">
 
-**Today** [OncoPattern](https://github.com/NetPranav/Cancer-classification-) · **Also today** [Magnm Build Planner](https://github.com/NetPranav/Magnm-Pitch) · **Design** Aurora glass · [All repositories](https://github.com/NetPranav?tab=repositories)
+**Today** [Magnm Build Planner](https://github.com/NetPranav/Magnm-Pitch) · **Also today** [LazyLayout](https://github.com/NetPranav/WebGen) · **Design** Now playing · [All repositories](https://github.com/NetPranav?tab=repositories)
 
 </div>
 
